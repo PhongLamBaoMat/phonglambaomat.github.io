@@ -128,7 +128,10 @@ theme = "chirpy-hugo"
 
   avatar = "/common/phonglambaomat_avatar.png"
 
-  [params.social]
-    name = "Phòng Làm Bảo Mật"
-    email = "zhuren@phonglambaomat.online"
-    links = ["https://github.com/PhongLamBaoMat"]
+[params.analytics.google]
+  id = "GTM-5MVPM6WX"
+
+[params.social]
+  name = "Phòng Làm Bảo Mật"
+  email = "zhuren@phonglambaomat.online"
+  links = ["https://github.com/PhongLamBaoMat"]
