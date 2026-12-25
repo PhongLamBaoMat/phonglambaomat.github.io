@@ -1,0 +1,16 @@
+# Author identities referenced from post front matter (`author: example`).
+#
+# Replace with your own. The shape mirrors upstream `_data/authors.yml`:
+#
+#   {author_id}:
+#     name: {full name}
+#     twitter: {twitter handle, without @}
+#     url: {homepage}
+
+zhuren:
+  name: Zhuren
+  url: https:://github.com/zhuren-plbm
+
+PhongLamBaoMat:
+  name: Phòng Làm Bảo Mật
+  url: https://github.com/PhongLamBaoMat

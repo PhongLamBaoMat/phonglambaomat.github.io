@@ -1,0 +1,60 @@
+From 974a805d984f133f6159a14d97b48382abf7b98f Mon Sep 17 00:00:00 2001
+From: zhuren-plbm <zhuren@phonglambaomat.online>
+Date: Thu, 24 Dec 2026 22:08:15 +0700
+Subject: [PATCH] remove tags
+
+---
+ layouts/baseof.html |  1 -
+ layouts/page.html   | 10 +---------
+ 2 files changed, 1 insertion(+), 10 deletions(-)
+
+diff --git a/layouts/baseof.html b/layouts/baseof.html
+index 9d76c3c..c9706ca 100644
+--- a/layouts/baseof.html
++++ b/layouts/baseof.html
+@@ -29,7 +29,6 @@
+               {{- if and (eq site.Params.search.backend "remote") site.Params.search.remote.panel (ne .Layout "search") }}
+               {{ partial "search-panel.html" . }}
+               {{- end }}
+-              {{ if $cachePanel }}{{ partialCached "trending-tags.html" . .Lang }}{{ else }}{{ partial "trending-tags.html" . }}{{ end }}
+             </div>
+             {{ block "panel" . }}{{ end }}
+           </aside>
+diff --git a/layouts/page.html b/layouts/page.html
+index 2020264..6587835 100644
+--- a/layouts/page.html
++++ b/layouts/page.html
+@@ -3,7 +3,6 @@
+ {{- if eq $kind "post" -}}
+   {{- $enableToc := partial "toc/enabled.html" . -}}
+   {{- $categoryLabels := partial "taxonomy-labels.html" (dict "page" . "taxonomy" "categories") -}}
+-  {{- $tagLabels := partial "taxonomy-labels.html" (dict "page" . "taxonomy" "tags") -}}
+   {{- $lang := .Lang -}}
+   {{- $params := .Site.Params -}}
+   {{- /* Beyond upstream (opt-in, `params.post_actions.position`, D-30). */ -}}
+@@ -152,13 +151,6 @@
+       {{ partial "post-edit.html" . }}
+     </div>
+ 
+-    {{- with .Params.tags }}
+-    <div class="post-tags">
+-      <i class="fa fa-tags fa-fw me-1"></i>
+-      {{ range . }}<a href="{{ printf "tags/%s/" (urlquery (partial "slugify.html" .)) | relURL }}" class="post-tag no-text-decoration">{{ index $tagLabels (lower .) | default . }}</a> {{ end }}
+-    </div>
+-    {{- end }}
+-
+     <div class="post-tail-bottom d-flex justify-content-between align-items-center mt-5 pb-2">
+       <div class="license-wrapper">
+         {{- $tpl := T "copyright.license.template" -}}
+@@ -177,7 +169,7 @@
+ <article class="px-1">
+   {{- $key := index (split (strings.Trim (partial "content-path.html" .) "/") "/") 0 -}}
+   {{- $title := .Title -}}
+-  {{- if in (slice "about" "archives" "categories" "tags") $key -}}
++  {{- if in (slice "about" "archives" "categories") $key -}}
+     {{- $title = T (printf "tabs.%s" $key) | default .Title -}}
+   {{- end }}
+   <h1 class="dynamic-title">{{ $title }}</h1>
+-- 
+2.54.0 (Apple Git-157)
+

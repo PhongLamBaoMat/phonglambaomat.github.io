@@ -1,0 +1,7 @@
+copyright:
+  license:
+    template: "This post is licensed under :LICENSE_NAME by the author."
+    name: "GPL-3.0"
+    link: "https://www.gnu.org/licenses/gpl-3.0.en.html"
+  brief: "Some rights reserved."
+  verbose: "Except where otherwise noted, the blog posts on this site are licensed under the GNU General Public License v3.0 (GPL-3.0) by the author."
