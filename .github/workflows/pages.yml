@@ -62,6 +62,7 @@ jobs:
           hugo --theme chirpy-hugo \
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --panicOnWarning --gc --minify \
+            --environment production
             -d "$GITHUB_WORKSPACE/public"
 
       - uses: actions/upload-pages-artifact@v5
