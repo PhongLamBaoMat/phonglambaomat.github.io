@@ -1,0 +1,3 @@
+[submodule "themes/chirpy-hugo"]
+	path = themes/chirpy-hugo
+	url = https://github.com/cpalau/chirpy-hugo
