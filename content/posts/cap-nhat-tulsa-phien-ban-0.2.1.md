@@ -2,7 +2,7 @@
 date = '2026-12-28T16:47:55+07:00'
 description = 'Phiên bản này mở rộng đáng kể phạm vi thu thập dữ liệu (crawler), bổ sung 35 trình thu thập (spider) mới và 69 nguồn cấp dữ liệu RSS mới, đồng thời loại bỏ 37 nguồn tin đã lỗi thời và khắc phục các vấn đề hiện có của hệ thống thu thập dữ liệu.'
 title = 'Cập nhật Tulsa phiên bản 0.2.1'
-categories = ['tulsa']
+categories = ['Tulsa']
 author = 'PhongLamBaoMat'
 +++
 
